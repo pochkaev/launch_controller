@@ -417,15 +417,7 @@ Repeat for channel B.
 
 ## 📜 License
 
-Choose your preferred license (MIT, GPL, proprietary, etc.) and replace this section.  
-Example:
-
-```text
-MIT License
-
-Copyright (c) ...
-...
-```
+I will think about it.... But now feel free to use it on your own risk, no quagurantiesratirs from my side.
 
 ---
 
